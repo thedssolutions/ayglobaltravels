@@ -12,7 +12,7 @@ export default function App() {
       <Header />
 
       <main id="content">
-        <section className="booking-section">
+        <section className="booking-section" id="home">
           <div className="container">
             <TravelBookingWidget />
           </div>

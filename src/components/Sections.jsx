@@ -10,7 +10,7 @@ function Section({ id, className = "", children }) {
 export function About() {
   const { title, text, button } = content.about;
   return (
-    <Section className="about-section">
+    <Section className="about-section" id="about-us">
       <div className="about-grid">
         <div className="about-collage">
           {images.gallery.map((src, i) => (
@@ -37,7 +37,7 @@ export function About() {
 export function Services() {
   const { title, subtitle, items } = content.services;
   return (
-    <Section id="next">
+    <Section id="services">
       <h2 className="section-title">{title}</h2>
       <p className="section-subtitle">{subtitle}</p>
 
@@ -98,7 +98,7 @@ export function Testimonials() {
 export function CallToAction() {
   const { title, text, button } = content.cta;
   return (
-    <Section>
+    <Section className="cta" id="contact">
       <h2 className="section-title">{title}</h2>
       <p className="section-text">{text}</p>
       <a className="btn" href="#">{button}</a>

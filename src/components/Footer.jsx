@@ -4,7 +4,8 @@ export default function Footer() {
   return (
     <footer className="site-footer">
       <div className="container footer-grid">
-        <img className="footer-logo" src={images.logo} alt="GlobalAirs logo" loading="lazy" />
+        <a className="site-title" href="/">AyGlobalTravelsLLP</a>
+        {/* <img className="footer-logo" src={images.logo} alt="GlobalAirs logo" loading="lazy" /> */}
 
         <ul className="footer-contact">
           {content.contact.map((line) => (

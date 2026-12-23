@@ -7,7 +7,7 @@ export default function Header() {
   return (
     <header className="site-header">
       <div className="header-inner">
-        <a className="site-title" href="/">GlobalAirs</a>
+        <a className="site-title" href="/">AyGlobalTravelsLLP</a>
 
         <nav className={`site-nav ${open ? "open" : ""}`} aria-label="Main menu">
           {content.nav.map((item) => (

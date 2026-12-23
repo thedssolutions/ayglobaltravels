@@ -18,10 +18,10 @@ const SERVICE_TEXT =
 
 export const content = {
   nav: [
-    { label: "Home", href: "/" },
-    { label: "About Us", href: "/about-us" },
-    { label: "Contact", href: "/Contact" },
-    { label: "Blogs", href: "/Blogs" },
+    { label: "Home", href: "#home" },
+    { label: "About Us", href: "#about-us" },
+    { label: "Our Services", href: "#services" },
+    { label: "Contact us", href: "#contact" },
   ],
 
   hero: {
@@ -67,9 +67,9 @@ export const content = {
   },
 
   cta: {
-    title: "A Title to Turn the Visitor Into a Lead",
-    text: "Use this short paragraph to explain how you will deliver this benefit to the visitor if they decide to work with you.",
-    button: "Learn more",
+    title: "Let's Bring Your Ideas to Life",
+    text: "Looking for the right partner to grow your business? We're here to help! Whether you need expert guidance, a tailored solution, or want to discuss your next big project, our team is ready to understand your goals and turn your vision into reality. Get in touch today, and let's start building something great together.",
+    button: "Get in Touch",
   },
 
   contact: ["123-456-7890", "123 Main Street, New York, NY 10001", "Mon-Fri 9:00AM - 5:00PM"],
