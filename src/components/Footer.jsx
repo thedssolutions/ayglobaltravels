@@ -6,7 +6,11 @@ export default function Footer() {
       <div className="container footer-grid">
         <a className="site-title" href="/">AyGlobalTravelsLLP</a>
         {/* <img className="footer-logo" src={images.logo} alt="GlobalAirs logo" loading="lazy" /> */}
-
+          <nav className="footer-nav" aria-label="Footer menu">
+          {content.nav.map((item) => (
+            <a key={item.href} href={item.href}>{item.label}</a>
+          ))}
+        </nav>
         <ul className="footer-contact">
           {content.contact.map((line) => (
             <li key={line}>{line}</li>
@@ -18,11 +22,7 @@ export default function Footer() {
           <a href="#" aria-label="Twitter">X</a>
         </div>
 
-        <nav className="footer-nav" aria-label="Footer menu">
-          {content.nav.map((item) => (
-            <a key={item.href} href={item.href}>{item.label}</a>
-          ))}
-        </nav>
+      
 
         <p className="copyright">© All Rights Reserved.</p>
       </div>
