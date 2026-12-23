@@ -13,12 +13,6 @@ export default function Hero() {
         </div>
         <img className="hero-img" src={images.hero} alt="" fetchPriority="high" />
       </div>
-
-      <div className="container gallery">
-        {images.gallery.map((src) => (
-          <img key={src} src={src} alt="" loading="lazy" />
-        ))}
-      </div>
     </section>
   );
 }

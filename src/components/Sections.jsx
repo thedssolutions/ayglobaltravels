@@ -1,5 +1,4 @@
-import { content } from "../data/content";
-
+import { content, images } from "../data/content";
 function Section({ id, className = "", children }) {
   return (
     <section id={id} className={`section ${className}`}>
@@ -11,10 +10,26 @@ function Section({ id, className = "", children }) {
 export function About() {
   const { title, text, button } = content.about;
   return (
-    <Section>
-      <h2 className="section-title">{title}</h2>
-      <p className="section-text">{text}</p>
-      <a className="btn" href="#">{button}</a>
+    <Section className="about-section">
+      <div className="about-grid">
+        <div className="about-collage">
+          {images.gallery.map((src, i) => (
+            <img
+              key={src}
+              src={src}
+              alt=""
+              loading="lazy"
+              className={`about-img about-img-${i + 1}`}
+            />
+          ))}
+        </div>
+
+        <div className="about-copy">
+          <h2 className="about-title">{title}</h2>
+          <p className="about-text">{text}</p>
+          <a className="about-btn" href="#">{button}</a>
+        </div>
+      </div>
     </Section>
   );
 }

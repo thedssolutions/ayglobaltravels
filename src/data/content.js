@@ -1,5 +1,5 @@
-const IMG = "https://ayglobaltravelsllp.com/wp-content/uploads/2026/10";
-
+// const IMG = "https://ayglobaltravelsllp.com/wp-content/uploads/2026/10";
+const IMG = "/public/img";
 export const images = {
   logo: `${IMG}/Air-fare-Logo.png`,
   hero: `${IMG}/1790779080-Kyoto.webp`,
